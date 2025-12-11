@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de respostas vitrual IA</title>
+    <!-- Link para o arquivo CSS externo (styles.css) -->
+    <link rel="stylesheet" href="./css/site.css">
+</head>
+<body class="container">
+
+    <div class="card">
+        <h1 class="title">
+            Gerador de respostas virtual IA
+        </h1>
+        <p class="subtitle">
+            Pergunte algo e esse modelo de IA irá gerar um texto atualizado usando uma Pesquisa Google.
+        </p>
+
+        <!-- Área de Input e Ação -->
+        <div class="input-area">
+            <textarea
+                id="promptInput"
+                class="prompt-input"
+                placeholder="Ex: Resuma os principais avanços da energia solar no último ano."
+                aria-label="Insira seu prompt aqui"
+            ></textarea>
+            
+            <button
+                id="generateButton"
+                onclick="generateContent()"
+                class="generate-button"
+            >
+                <span id="buttonText">Gerar Conteúdo</span>
+                <div id="loadingIndicator" class="loader hidden"></div>
+            </button>
+        </div>
+
+        <!-- Área de Resultado -->
+        <div class="result-area">
+            <h2 class="result-title">
+                Resultado da Geração
+            </h2>
+            <div id="outputContainer" class="output-container">
+                <p id="responseText" class="response-text">O conteúdo que será gerado pela IA aparecerá aqui.</p>
+                
+                <!-- Área de Citações -->
+                <div id="sourcesContainer" class="sources-container hidden">
+                    <p class="sources-title">Fontes Utilizadas:</p>
+                    <ul id="sourcesList" class="sources-list">
+                        <!-- Citações serão inseridas aqui via JavaScript -->
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Mensagem de Erro -->
+            <div id="errorMessage" class="error-message hidden">
+                Ocorreu um erro. Por favor, tente novamente.
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
